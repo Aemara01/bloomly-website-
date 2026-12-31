@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', sans-serif; background: #0D0D0D; color: #FFFFFF; line-height: 1.8; }
+a { color: #00FFA3; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 2rem 5%; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.logo { font-family: 'Archivo Black', sans-serif; font-size: 1.5rem; color: #FFFFFF; text-decoration: none; }
+.back { font-weight: 700; text-decoration: none; }
+main { max-width: 760px; margin: 0 auto; padding: 4rem 5%; }
+h1 { font-family: 'Archivo Black', sans-serif; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.15; margin-bottom: 1rem; }
+h2 { font-family: 'Archivo Black', sans-serif; font-size: 1.5rem; line-height: 1.3; margin: 2.5rem 0 1rem; color: #00FFA3; }
+p, li { color: #C4C4C4; font-size: 1.08rem; }
+p { margin-bottom: 1.2rem; }
+ul, ol { margin: 0 0 1.5rem 1.5rem; }
+li { margin-bottom: 0.6rem; }
+strong { color: #FFFFFF; }
+time { color: #999999; font-size: 0.95rem; }
+.meta { margin-bottom: 2.5rem; color: #999999; }
+.card { display: block; padding: 2rem; margin-top: 1.5rem; border: 1px solid rgba(255, 255, 255, 0.1); border-left: 4px solid #00FFA3; text-decoration: none; }
+.card:hover { background: rgba(0, 255, 163, 0.05); }
+.card h2 { margin: 0.5rem 0; }
+.card p { margin: 0; }
+.cta { margin-top: 3rem; padding: 2rem; border: 2px solid #00FFA3; }
+.cta p { margin: 0; }
+footer { padding: 3rem 5%; border-top: 1px solid rgba(255, 255, 255, 0.08); text-align: center; color: #999999; }
